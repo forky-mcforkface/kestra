@@ -50,7 +50,7 @@
     "element-plus": ">=2.13.5",
     "monaco-editor": "*",
     "vue": "^3.5.0",
-    "vue-i18n": "^11.4.4",
+    "vue-i18n": "^11.4.26",
     "vue-material-design-icons": "^5.3.1",
     "vue-router": ">=5.0.0",
     "yaml": "^2.8.2"
@@ -71,7 +71,7 @@
     "unified": ">=11.0.5",
     "vue": "^3.5.0",
     "vue-echarts": ">=8.3.2",
-    "vue-i18n": "^11.4.4",
+    "vue-i18n": "^11.4.26",
     "xss": "^1.0.17"
   },
   "devDependencies": {
